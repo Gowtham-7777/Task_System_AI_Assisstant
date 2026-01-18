@@ -1,0 +1,66 @@
+.task-list {
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+}
+
+.empty-state {
+  background: white;
+  border-radius: 12px;
+  padding: 60px 20px;
+  text-align: center;
+  color: #999;
+  font-size: 1.1em;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+.task-group {
+  background: white;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+.group-title {
+  margin: 0;
+  padding: 15px 20px;
+  font-size: 1em;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  color: white;
+}
+
+.group-title.state-not-started {
+  background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);
+}
+
+.group-title.state-in-progress {
+  background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%);
+}
+
+.group-title.state-completed {
+  background: linear-gradient(135deg, #43e97b 0%, #38f9d7 100%);
+}
+
+.tasks {
+  padding: 15px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+@media (max-width: 640px) {
+  .task-list {
+    gap: 15px;
+  }
+
+  .group-title {
+    padding: 12px 15px;
+    font-size: 0.9em;
+  }
+
+  .tasks {
+    padding: 10px;
+  }
+}
